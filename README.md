@@ -56,7 +56,7 @@ Host script results:
 
 Nmap also fingerprinted the target's hostname (`DESKTOP-DM4DBSI`) and OS build via the RDP certificate — a reminder of how much reconnaissance information a simple scan can reveal.
 
-![Nmap scan results](screenshots/open%20ports.png)
+![Nmap scan results](screenshots/open_ports.png)
 
 ## 3. Packet capture (Wireshark)
 
