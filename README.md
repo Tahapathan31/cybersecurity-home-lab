@@ -56,7 +56,7 @@ Host script results:
 
 Nmap also fingerprinted the target's hostname (`DESKTOP-DM4DBSI`) and OS build via the RDP certificate — a reminder of how much reconnaissance information a simple scan can reveal.
 
-**[Add screenshot: `nmap-scan-result.png`]**
+![Nmap scan results](screenshots/open%20ports.png)
 
 ## 3. Packet capture (Wireshark)
 
@@ -71,8 +71,8 @@ This surfaced the TCP three-way handshake pattern Nmap generates per port:
 - **SYN, ACK** — Windows responds that the port is open
 - **RST** — Nmap tears down the connection immediately instead of completing the handshake (a "half-open" / SYN scan), allowing many ports to be checked quickly
 
-**[Add screenshot: `wireshark-syn-scan.png`]**
-**[Add screenshot: `wireshark-tcp-detail.png`]**
+![Wireshark SYN scan](screenshots/wireshark-syn-scan.png)
+   ![Wireshark TCP detail](screenshots/tcp-detail.png)
 
 ## 4. Security analysis
 
